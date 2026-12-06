@@ -1,30 +1,54 @@
-# Aditya Kumar Dhiman — Developer Portfolio
+# Personal Expense Tracker & Budget Advisor
 
-> B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024-28
+## Introduction
+This is a beginner-friendly Python project designed to help college students record income and expenses, manage category-wise monthly budgets and understand their spending.
 
----
+## Features
+- Add income and expenses
+- Show all transactions
+- Show monthly category budgets
+- Financial summary with remaining balance and percentage of income spent
+- Monthly spending bar chart
+- Income vs expense line chart
+- Transaction amount histogram
+- Search transactions by category
+- Change a category budget during the program session
 
-## Repository Index
+## Python concepts used
+- Classes and objects
+- Inheritance
+- Functions
+- while loop and if-elif-else
+- Lists and dictionaries
+- CSV file handling
+- try-except input validation
+- Matplotlib charts
 
-| Repository | Description | Tech Stack | Status |
-|------------|-------------|------------|--------|
-| [cse103-lab-LAB3](https://github.com/adityakdhiman/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/adityakdhiman/developer-portfolio) | This portfolio index | Markdown | Active |
+## Files
+- `main.py`: Main menu and program functions
+- `transaction.py`: Transaction, Expense and Income classes
+- `budget.py`: Category budgets and budget alerts
+- `analytics.py`: Financial summary and graphs
+- `transactions.csv`: Sample student transactions
+- `README.md`: Project information
 
----
+## Requirements
+Python 3 and Matplotlib.
 
-## Current Skills
+Install Matplotlib:
+```bash
+python -m pip install matplotlib
+```
 
-- Python — 50%
-- Linux / Bash — 40%
-- Git / GitHub — 50%
+## Run
+Open the project folder in VS Code, open Terminal, and run:
+```bash
+python main.py
+```
 
----
+## Date formats
+Transaction date: `YYYY-MM-DD`
+Budget/chart month: `YYYY-MM`
 
-## Learning Roadmap
-
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
-
-## Progress Tracker
-
-See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
+## Note
+Budget changes made from the menu last only for the current program session. To change default budgets permanently, edit the dictionary in `budget.py`.
